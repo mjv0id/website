@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="witdh=device-width, initial-scale=1.0">
+		<title>writings</title>
+		<style>
+			body {
+				font-family: "Times New Roman", serif;
+				margin: 0;
+				width: 100%;
+				height: 100%;
+			}
+
+			#main {
+				max-width: 750px;
+				min-height: 100vh;
+				display: flex;
+				flex-direction: column;
+				align-items: flex-start;
+				justify-content: center;
+				margin: auto;
+			}
+
+			nav, a {
+				text-decoration: none;
+				color: blue;
+			}
+
+			.separators {
+				color: black;
+			}
+			
+			h3 {
+				margin-top: 30px;
+				margin-bottom: 0;
+			}
+
+			#posts {
+				margin-top: 10px;
+				display: flex;
+				align-items: space-between;
+				gap: 30px;
+			}
+		</style>
+	</head>
+</html>
+<body>
+	<div id="main">
+		<nav>
+			<a href="gallery.html">back</a>
+			<span class="separators">//
+			<a href="index.html">home</a>
+		</nav>
+
+		<h3>blog</h3>
+		<div id="posts">
+			<span class="dates">2026-31-12</span><span class="separators">//</span><a href="#">goodbye 2026</a>
+		</div>
+	</div>
+</body>
